@@ -12,6 +12,7 @@
     ./git.nix
     ./insert-license.nix
     ./nixfmt.nix
+    ./obsidian.nix
     ./ssh.nix
     ./switch-shell.nix
   ];
