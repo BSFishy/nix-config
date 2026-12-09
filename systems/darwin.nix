@@ -10,6 +10,10 @@ let
 in
 {
   modules = [
+    {
+      nixpkgs.overlays = [ (import ../pkgs/overlay.nix) ];
+    }
+
     # basic configurations
     ../modules/nix-darwin/basic
     ../modules/nix-darwin/homebrew

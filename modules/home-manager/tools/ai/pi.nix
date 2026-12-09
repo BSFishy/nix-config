@@ -86,6 +86,7 @@ in
 
     home.file.".pi/agent/AGENTS.md".source = ../AGENTS.md;
     home.file.".pi/agent/extensions/pi-attention.ts".source = ./pi-attention.ts;
+    home.file.".pi/agent/extensions/pi-web-access".source = pkgs.pi-web-access;
 
     home.file.".pi/agent/skills/documentation".source = ./skills/documentation;
     home.file.".pi/agent/skills/command-not-found".source = ./skills/command-not-found;

@@ -19,6 +19,10 @@ in
   inherit system;
 
   modules = [
+    {
+      nixpkgs.overlays = [ (import ../pkgs/overlay.nix) ];
+    }
+
     # nix-index database so we don't have to build it on every system
     inputs.nix-index-database.nixosModules.nix-index
 

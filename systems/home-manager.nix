@@ -8,11 +8,15 @@
 }:
 
 let
-  pkgs = inputs.nixpkgs;
+  overlay = import ../pkgs/overlay.nix;
+  pkgs = import inputs.nixpkgs {
+    inherit system;
+    overlays = [ overlay ];
+  };
   agenix = inputs.agenix;
 in
 {
-  pkgs = pkgs.legacyPackages.${system};
+  inherit pkgs;
 
   modules = [
     # standard modules
