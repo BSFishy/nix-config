@@ -5,9 +5,10 @@
     "enabled": true
   },
   "enabledManagers": ["nix"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "lockFileMaintenance": {
-    "enabled": true,
-    "schedule": ["0 0 * * 0"]
+    "enabled": true
   }
 }
