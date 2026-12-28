@@ -8,6 +8,6 @@
   "dependencyDashboard": true,
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["* * * * 0"]
+    "schedule": ["0 0 * * 0"]
   }
 }
